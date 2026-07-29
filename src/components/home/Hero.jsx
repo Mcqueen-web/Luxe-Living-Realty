@@ -15,7 +15,7 @@ function Hero() {
         loop
         muted
         playsInline
-        poster={buildhero1}
+        
       />
       <div className="absolute inset-0 bg-linear-to-r from-black/90 via-black/60 to-transparent" />
       <div className="absolute inset-0 bg-linear-to-b from-black/50 via-transparent to-black/95" />

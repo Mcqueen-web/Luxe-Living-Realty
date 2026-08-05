@@ -1,4 +1,4 @@
-import { ArrowLeft, Check, MapPin, Maximize2, Tag } from 'lucide-react'
+import { ArrowLeft, Check, MapPin, Maximize2, MessageCircle, Tag } from 'lucide-react'
 import { Link, useParams } from 'react-router-dom'
 import CTASection from '../components/CTASection'
 import Reveal from '../components/Reveal'
@@ -85,13 +85,13 @@ function PropertyDetail() {
               <p className="mt-4 leading-relaxed text-gray-600">
                 Speak with our advisory team for availability, floor plans, commercial terms, and viewing times.
               </p>
-              <Link to="/contact" className="mt-7 inline-flex w-full items-center justify-center bg-[#d4af37] px-6 py-4 font-semibold text-[#0b0e14] hover:bg-[#0b0e14] hover:text-white">
-                Request Property Details
-              </Link>
+              <a href="https://wa.me/233543237523" target="_blank" rel="noreferrer" className="mt-7 inline-flex w-full items-center justify-center gap-2 bg-[#d4af37] px-6 py-4 font-semibold text-[#0b0e14] hover:bg-[#0b0e14] hover:text-white">
+                <MessageCircle size={19} /> WhatsApp for Property Details
+              </a>
               <div className="mt-6 border-t border-gray-200 pt-6 text-sm text-gray-600">
-                <p className="font-semibold text-gray-950">Luxe Living Realty Advisory</p>
-                <p className="mt-2">+233 30 000 0000</p>
-                <p className="mt-1">hello@luxelivingrealty.com</p>
+                <p className="font-semibold text-gray-950">Lux Living Realty Ghana</p>
+                <p className="mt-2">+233 543 237 523</p>
+                <p className="mt-1">mcqueen442@gmail.com</p>
               </div>
             </aside>
           </Reveal>

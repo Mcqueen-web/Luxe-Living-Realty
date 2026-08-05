@@ -1,6 +1,6 @@
-# Luxe Living Realty
+# Lux Living Realty Ghana
 
-A complete premium commercial real estate website built with React, Vite, JavaScript, Tailwind CSS v4, React Router, Framer Motion, and Lucide React.
+A complete premium real estate website built with React, Vite, JavaScript, Tailwind CSS v4, React Router, Framer Motion, and Lucide React.
 
 ## Included pages
 

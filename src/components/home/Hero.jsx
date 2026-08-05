@@ -34,7 +34,7 @@ function Hero() {
             Spaces That Inspire Success
           </h1>
           <p className="mt-7 max-w-2xl text-base leading-relaxed text-gray-300 sm:text-lg md:text-xl">
-            We help businesses, investors, and property owners make confident commercial real estate decisions through insight, precision, and trusted local expertise.
+            We help businesses, investors, and property owners make confident real estate decisions through insight, precision, and trusted local expertise.
           </p>
           <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
             <Link

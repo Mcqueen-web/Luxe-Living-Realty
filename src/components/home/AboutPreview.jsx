@@ -19,7 +19,7 @@ function AboutPreview() {
           <SectionHeading
             kicker="Built on better advice"
             title="Commercial real estate, handled with clarity."
-            text="Luxe Living Realty combines market evidence, practical transaction experience, and a highly personal service model. We work with clients who value direct communication and decisions grounded in commercial reality."
+            text="Lux Living Realty Ghana combines market evidence, practical transaction experience, and a highly personal service model. We work with clients who value direct communication and decisions grounded in commercial reality."
             light
           />
 

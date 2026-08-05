@@ -20,7 +20,7 @@ function Services() {
       <PageHero
         kicker="Advisory services"
         title="Property expertise that moves decisions forward."
-        text="Integrated commercial real estate services for occupiers, owners, investors, and developers."
+        text="Integrated real estate services for occupiers, owners, investors, and developers."
         image={pageservice1}
       />
 

@@ -1,4 +1,4 @@
-import { Linkedin, Mail, MessageCircle } from 'lucide-react'
+import { Mail, MessageCircle } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import Logo from './Logo'
 
@@ -6,9 +6,9 @@ const linkGroups = [
   {
     title: 'Properties',
     links: [
-      ['Office', '/properties?type=Office'],
-      ['Industrial', '/properties?type=Industrial'],
-      ['Retail', '/properties?type=Retail'],
+      ['Residence', '/properties?type=Residence'],
+      ['Business Office', '/properties?type=Business+Office'],
+      ['Land', '/properties?type=Land'],
       ['Development Land', '/properties?type=Land'],
     ],
   },
@@ -25,7 +25,6 @@ const linkGroups = [
     title: 'Company',
     links: [
       ['About Us', '/about'],
-      ['Insights', '/insights'],
       ['Contact', '/contact'],
       ['Careers', '/contact'],
     ],
@@ -40,19 +39,15 @@ function Footer() {
           <div className="lg:col-span-2">
             <Logo />
             <p className="mt-6 max-w-md leading-relaxed text-gray-400">
-              Independent commercial real estate advice for occupiers, owners, investors, and developers seeking better property decisions.
+              Trusted Ghanaian real estate guidance for individuals, families, businesses, investors, and developers seeking quality property opportunities across Ghana.
             </p>
             <div className="mt-7 flex gap-3">
-              {[Linkedin, MessageCircle, Mail].map((Icon, index) => (
-                <a
-                  key={index}
-                  href={index === 2 ? 'mailto:hello@luxelivingrealty.com' : '#'}
-                  className="inline-flex h-11 w-11 items-center justify-center border border-white/15 text-gray-300 hover:border-[#d4af37] hover:text-[#d4af37]"
-                  aria-label={index === 0 ? 'LinkedIn' : index === 1 ? 'Message us' : 'Email us'}
-                >
-                  <Icon size={18} />
-                </a>
-              ))}
+              <a href="https://wa.me/233543237523" target="_blank" rel="noreferrer" className="inline-flex h-11 w-11 items-center justify-center border border-white/15 text-gray-300 hover:border-[#d4af37] hover:text-[#d4af37]" aria-label="Chat with us on WhatsApp">
+                <MessageCircle size={18} />
+              </a>
+              <a href="mailto:mcqueen442@gmail.com" className="inline-flex h-11 w-11 items-center justify-center border border-white/15 text-gray-300 hover:border-[#d4af37] hover:text-[#d4af37]" aria-label="Email us">
+                <Mail size={18} />
+              </a>
             </div>
           </div>
 
@@ -73,7 +68,6 @@ function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col gap-4 border-t border-white/10 pt-7 text-sm text-gray-500 md:flex-row md:items-center md:justify-between">
-          <p>© {new Date().getFullYear()} Luxe Living Realty. All rights reserved.</p>
           <div className="flex gap-5">
             <a href="#" className="hover:text-white">Privacy Policy</a>
             <a href="#" className="hover:text-white">Terms of Service</a>

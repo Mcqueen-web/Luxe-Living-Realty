@@ -4,8 +4,6 @@ import ScrollToTop from './components/ScrollToTop'
 import About from './pages/About'
 import Contact from './pages/Contact'
 import Home from './pages/Home'
-import InsightDetail from './pages/InsightDetail'
-import Insights from './pages/Insights'
 import NotFound from './pages/NotFound'
 import Properties from './pages/Properties'
 import PropertyDetail from './pages/PropertyDetail'
@@ -22,8 +20,6 @@ function App() {
           <Route path="/properties/:slug" element={<PropertyDetail />} />
           <Route path="/services" element={<Services />} />
           <Route path="/about" element={<About />} />
-          <Route path="/insights" element={<Insights />} />
-          <Route path="/insights/:slug" element={<InsightDetail />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
         </Route>

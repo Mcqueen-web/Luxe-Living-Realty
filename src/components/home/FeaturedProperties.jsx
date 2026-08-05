@@ -13,7 +13,7 @@ function FeaturedProperties() {
           <SectionHeading
             kicker="Featured opportunities"
             title="Properties selected for performance"
-            text="Explore a sample of current office, industrial, retail, mixed-use, and development opportunities."
+            text="Explore a selection of residences, business offices, and development land across Ghana."
             light
           />
           <Link

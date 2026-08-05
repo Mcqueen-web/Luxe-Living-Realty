@@ -1,5 +1,4 @@
-import { ArrowRight } from 'lucide-react'
-import { Link } from 'react-router-dom'
+import { MessageCircle } from 'lucide-react'
 import Buildcta1 from "../assets/Buildcta1.jpg";
 
 
@@ -17,12 +16,12 @@ function CTASection() {
           <p className="text-xs font-bold uppercase tracking-[0.28em] text-[#d4af37]">Start a conversation</p>
           <h2 className="mt-4 text-3xl font-bold tracking-tight md:text-5xl">Ready to Find Your Next Space?</h2>
         </div>
-        <Link
-          to="/contact"
+        <a
+          href="https://wa.me/233543237523" target="_blank" rel="noreferrer"
           className="group inline-flex w-fit items-center gap-3 bg-[#d4af37] px-7 py-4 font-semibold text-[#0b0e14] hover:bg-white"
         >
-          Get In Touch <ArrowRight size={19} className="transition-transform group-hover:translate-x-1" />
-        </Link>
+          WhatsApp Us <MessageCircle size={19} />
+        </a>
       </div>
     </section>
   )

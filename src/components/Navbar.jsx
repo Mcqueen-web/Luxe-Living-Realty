@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion'
-import { Menu, X } from 'lucide-react'
+import { Menu, MessageCircle, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
 import Logo from './Logo'
@@ -9,7 +9,6 @@ const navItems = [
   { label: 'Properties', to: '/properties' },
   { label: 'Services', to: '/services' },
   { label: 'About', to: '/about' },
-  { label: 'Insights', to: '/insights' },
 ]
 
 function Navbar() {
@@ -63,12 +62,12 @@ function Navbar() {
         </div>
 
         <div className="hidden lg:block">
-          <NavLink
-            to="/contact"
+          <a
+            href="https://wa.me/233543237523" target="_blank" rel="noreferrer"
             className="inline-flex items-center justify-center border border-[#d4af37] px-5 py-3 text-sm font-semibold text-[#d4af37] hover:bg-[#d4af37] hover:text-[#0b0e14]"
           >
-            Get In Touch
-          </NavLink>
+            <MessageCircle size={18} /> WhatsApp Us
+          </a>
         </div>
 
         <button
@@ -106,12 +105,12 @@ function Navbar() {
                   {item.label}
                 </NavLink>
               ))}
-              <NavLink
-                to="/contact"
+              <a
+                href="https://wa.me/233543237523" target="_blank" rel="noreferrer"
                 className="mt-5 inline-flex items-center justify-center bg-[#d4af37] px-5 py-3.5 font-semibold text-[#0b0e14]"
               >
-                Get In Touch
-              </NavLink>
+                <MessageCircle size={18} className="mr-2" /> WhatsApp Us
+              </a>
             </div>
           </motion.div>
         )}

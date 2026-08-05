@@ -19,18 +19,18 @@ const values = [
 ]
 
 const team = [
-  { name: 'Jason Taylor', role: 'Managing Partner', image:Jason },
-  { name: 'Sarah Bartman', role: 'Director, Advisory', image:Sarah },
-  { name: 'Phili Burton', role: 'Director, Transactions', image:Phili },
+  { name: 'Philip Antwi', role: 'Managing Partner', image:Jason },
+  { name: 'Sarah Agyeiwaa', role: 'Director, Advisory', image:Sarah },
+  { name: 'Michael Owusu', role: 'Director, Transactions', image:Phili },
 ]
 
 function About() {
   return (
     <>
       <PageHero
-        kicker="About Luxe Living Realty"
+        kicker="About Lux Living Realty Ghana"
         title="Independent thinking. Enduring property value."
-        text="We built Luxe Living Realty to give commercial real estate clients sharper advice, stronger execution, and a more personal experience."
+        text="We built Lux Living Realty Ghana to give real estate clients sharper advice, stronger execution, and a more personal experience."
         image={Hall1}
       />
 
@@ -40,7 +40,7 @@ function About() {
             <div className="h-105 overflow-hidden md:h-150">
               <img
                 src={Hall2}
-                alt="Luxe Living Realty real estate advisory team working together"
+                alt="Lux Living Realty Ghana real estate advisory team working together"
                 className="h-full w-full object-cover"
               />
             </div>
@@ -54,11 +54,11 @@ function About() {
             <SectionHeading
               kicker="Our story"
               title="A better advisory experience starts with alignment."
-              text="Luxe Living Realty was created around a simple idea: the best property advice begins with a deep understanding of the client’s business, investment strategy, or development ambition."
+              text="Lux Living Realty Ghana was created around a simple idea: the best property advice begins with a deep understanding of the client’s business, investment strategy, or development ambition."
             />
             <div className="mt-7 space-y-5 leading-relaxed text-gray-600">
               <p>
-                We are an independent commercial real estate firm serving occupiers, landlords, investors, and developers. Our team combines local market knowledge with disciplined analysis and hands-on transaction management.
+                We are an independent real estate firm serving occupiers, landlords, investors, and developers. Our team combines local market knowledge with disciplined analysis and hands-on transaction management.
               </p>
               <p>
                 Independence lets us stay selective, move quickly, and give direct advice. We measure success by the quality of the decision and the long-term value created—not simply by completing a transaction.

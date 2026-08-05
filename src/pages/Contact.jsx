@@ -1,4 +1,4 @@
-import { Building2, Clock3, Mail, MapPin, Phone } from 'lucide-react'
+import { Building2, Clock3, Mail, MapPin, MessageCircle } from 'lucide-react'
 import { useState } from 'react'
 import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
@@ -7,8 +7,8 @@ import contact2 from "../assets/contact2.jpg";
 
 
 const contactDetails = [
-  { icon: Phone, label: 'Call us', value: '+233 543 237 523' },
-  { icon: Mail, label: 'Email us', value: 'mcqueen@luxelivingrealty.com' },
+  { icon: MessageCircle, label: 'WhatsApp us', value: '+233 543 237 523', href: 'https://wa.me/233543237523' },
+  { icon: Mail, label: 'Email us', value: 'mcqueen442@gmail.com', href: 'mailto:mcqueen442@gmail.com' },
   { icon: MapPin, label: 'Visit us', value: 'Santasi, Kumasi, Ghana' },
   { icon: Clock3, label: 'Office hours', value: 'Monday–Friday, 8:30 AM–5:30 PM' },
 ]
@@ -39,21 +39,21 @@ function Contact() {
       <section className="section-space bg-white">
         <div className="container-shell grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <Reveal>
-            <p className="text-xs font-bold uppercase tracking-[0.28em] text-[#9a7817]">Luxe Living Realty</p>
+            <p className="text-xs font-bold uppercase tracking-[0.28em] text-[#9a7817]">Lux Living Realty Ghana</p>
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-gray-950 md:text-5xl">Start with a clear conversation.</h2>
             <p className="mt-5 text-lg leading-relaxed text-gray-600">
               Whether you are searching, leasing, selling, investing, or planning a development, share the basic details and we will connect you with the right person.
             </p>
 
             <div className="mt-10 space-y-4">
-              {contactDetails.map(({ icon: Icon, label, value }) => (
+              {contactDetails.map(({ icon: Icon, label, value, href }) => (
                 <div key={label} className="flex gap-4 border-b border-gray-200 pb-5">
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center bg-[#d4af37]/15 text-[#9a7817]">
                     <Icon size={20} />
                   </div>
                   <div>
                     <p className="text-xs font-bold uppercase tracking-[0.16em] text-gray-500">{label}</p>
-                    <p className="mt-1 font-semibold text-gray-950">{value}</p>
+                    {href ? <a href={href} target={href.startsWith('http') ? '_blank' : undefined} rel={href.startsWith('http') ? 'noreferrer' : undefined} className="mt-1 inline-block font-semibold text-gray-950 hover:text-[#9a7817]">{value}</a> : <p className="mt-1 font-semibold text-gray-950">{value}</p>}
                   </div>
                 </div>
               ))}

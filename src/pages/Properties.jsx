@@ -48,7 +48,7 @@ function Properties() {
       <PageHero
         kicker="Property portfolio"
         title="Find a space built for what comes next."
-        text="Browse selected commercial opportunities across office, industrial, retail, mixed-use, and development land."
+        text="Browse selected residences, business offices, and development land across Ghana."
         image={pageprop1}
       />
 
